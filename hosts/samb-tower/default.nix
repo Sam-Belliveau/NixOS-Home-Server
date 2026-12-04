@@ -42,7 +42,8 @@
     qbittorrent.enable = false;
     syncthing.enable = true;
     homepage.enable = true;
-    capturegraph.enable = true;
+    # capture-graph.org now runs on capturegraph-server at Cornell.
+    capturegraph.enable = false;
     claudeRemoteControl.enable = true;
   };
 
